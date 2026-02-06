@@ -1,5 +1,4 @@
-# PatternFlow (PatternPal) 🧠📘
-Welcome to **PatternFlow**!  
+Welcome to **PatternFlow 🧠📘**!  
 A pattern-based **DSA learning platform** that helps users master problem-solving by **understanding algorithmic patterns instead of memorizing solutions**.
 
 ---
@@ -22,14 +21,9 @@ It teaches **how to recognize patterns**, **when to apply them**, and **why they
 🛠️ **Tech Stack**
 
 | Layer | Technology |
-|------|------------|
 | **Frontend** | React 18, TypeScript, Vite |
-| **Styling** | Tailwind CSS, shadcn/ui |
-| **State & Validation** | TanStack React Query, Zod |
-| **Backend / Auth** | Lovable Cloud |
+| **Styling** | Tailwind CSS |
 | **Database** | PostgreSQL |
-| **UI Design** | Dark theme, JetBrains Mono, Glassmorphism |
-
 
 ---
 
